@@ -7,7 +7,7 @@ shadow = { id = "com.gradleup.shadow", version.ref = "shadow-plugin" }
 gretty = { id = "org.gretty", version.ref = "gretty-plugin" }
 
 [versions]
-spotless-plugin = "8.11.0"
+spotless-plugin = "8.12.0"
 lombok-plugin = "9.8.3"
 versions-plugin = "0.67.0"
 catalog-update-plugin = "1.1.2"
@@ -18,7 +18,7 @@ jakarta-jstl-api = "3.0.2"
 glassfish-jstl = "3.0.1"
 slf4j = "2.0.20"
 logbook = "4.2.0"
-unirest = "4.11.3"
+unirest = "4.11.11"
 assertj = "3.27.7"
 junit-bom = "6.1.3"
 
